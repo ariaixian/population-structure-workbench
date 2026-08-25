@@ -1,0 +1,65 @@
+# Deny research data by default. Add only synthetic fixtures under tests/fixtures/.
+data/
+raw/
+private/
+results/
+outputs/
+artifacts/
+*.vcf
+*.vcf.gz
+*.bcf
+*.bed
+*.bim
+*.fam
+*.ped
+*.gen
+*.fstat
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.rds
+*.RData
+*.Rhistory
+*.log
+
+# Documents and rendered research outputs may contain restricted content.
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Editors and operating systems
+.DS_Store
+._*
+~$*
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+config.yaml
+*.pem
+*.key
